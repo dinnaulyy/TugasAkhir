@@ -1,0 +1,577 @@
+@font-face {
+    font-family: 'SignPainter'; 
+    src: url('../font/SignPainter.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+header {
+    height: 500px;
+    width: 100%;
+    padding: 0; 
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url('img/img/Background-1.png');
+    background-size: cover;
+    background-position: bottom;
+}
+
+header h1, header h5{
+    padding-top: 50px;
+    text-align: center;
+    color: white;
+    line-height: 0;
+}
+header h1{
+    font-weight: 200;
+    font-family: 'SignPainter';
+    font-size: 55px;
+    margin-top: 100px;
+}
+header h5{
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    font-weight: 300;
+    font-size: 15px;
+    margin-top: -40px;
+}
+.logo{
+    width: 240px;
+    height: 35px;
+    margin-top: 10px;
+    margin-left: 50px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+  
+}
+nav ul{
+    margin-right: 20px;
+    display: flex;
+    list-style: none;
+    gap: 20px;
+ 
+}
+nav ul li a{
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+} 
+.btn{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: #22c55e;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn img{
+    width: 20px;
+    height: 20px;
+    padding-left: 5px;
+    margin-right: 5px;
+}
+ .content1 h3{
+    text-align: center;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+.content1 h1{
+    margin-bottom: -22px;
+    text-align: center;
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+
+}
+.content1 .reason{
+    display: flex;
+    gap: 30px;
+}
+.reason1{
+    margin: 20px;
+    padding: 10px;
+    width: 300px;
+    height: 200px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.reason1 img{
+    width: 55px;
+    height: 55px;
+}
+.reason1 h5{
+    margin-top: 10px;
+    margin-bottom: 0;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+ }
+
+.reason1 h4{
+    color: #000000;
+    margin-top: 10px;
+    margin-bottom: 0;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+.content2{
+    overflow: hidden;
+    width: 100%;
+    height: 50%;
+    justify-content: center; /* Rata tengah horizontal (kanan-kiri) */
+    align-items: center;   
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)), url('img/img/Background-3.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+.client{
+    padding-bottom: 10px;
+    padding-top: 20px;
+    padding-left: 15%;
+    display: flex; 
+    gap: 30px;
+}
+.profile img{
+   padding-top: 15px;
+    width: 110px; 
+    height: 110px;         
+    border-radius: 50%;   
+    object-fit: cover;     
+    object-position: center; 
+
+}
+.content2 h3{
+    margin-top: -2px;
+    padding-top: -30px;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+.content2 h1{
+    padding-top: 20px;
+    padding-bottom: -20px;
+    color: white;
+    margin-bottom: -22px;
+    text-align: center;
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+
+}
+.descrip h2{
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+.descrip h5{
+    margin-top: -12px;
+    padding: 10px;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+.bgtext h5{
+    border-radius: 10px;
+    background-color: #a2a2a2af;
+    color: white;
+    padding: 10px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+    height: auto;
+    width: 90%;
+}
+.slider-client {
+    display: flex;
+    width: 100%;
+    max-width: 800px; 
+    margin: 30px auto;
+    overflow-x: auto;   
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 20px;         
+    padding: 10px;
+}
+.slider-client::-webkit-scrollbar {
+    display: inline;
+}
+.client {
+    min-width: 100%;  
+    scroll-snap-align: center;
+    box-sizing: border-box;
+    display: flex;     
+    align-items: center;
+    justify-content: center;
+}
+.content3{
+    margin-right: 10px;
+    margin-left: 10px;
+    height: 400px;
+    text-align: center;
+    justify-content: center;
+}
+.container{
+    justify-content: center;
+    display: flex;
+    gap: 25px;
+}
+.card{
+    margin: 0;
+    width: 200px;
+    height: 210px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+
+}
+.card img{
+    object-fit: cover;     
+    object-position: center;
+    width: 200px;
+    height: 110px;
+}
+.card h3{
+    font-size: medium;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+}
+.card h4{
+    padding: 15px;
+    margin-top: -22px;
+    color: rgb(33, 33, 33);
+    font-size: small;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 200;
+}
+.content3 h1{
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 200;
+}
+.content3 .text{
+    font-size: small;
+    margin-top: -40px;
+    margin-bottom: 50px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 200;
+}
+
+.man{
+    margin-left: 10px;
+    margin-right: -100px;
+    padding-bottom: 75px;
+    width: 320px;
+    transform: scaleX(-1);
+}
+.content4{
+    display: flex;
+    width: 100%;
+    height: 240px;
+    justify-content: center;
+    align-items: center;   
+    background-repeat: no-repeat;
+    background-image: linear-gradient(rgba(20, 37, 54, 0.701), rgba(20, 38, 57, 0.813)), url('img/img/Background-2.jpeg');
+    background-size: cover;
+    background-position: center;
+
+}
+.button{
+    margin-left: -180px;
+    width: fit-content;
+    height: fit-content;
+    margin-top: 40px;
+    display: flex;
+    background-color:  #22c55e;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.button img{
+    width: 20px;
+    height: 20px;
+    padding-left: 5px;
+    margin-right: 10px;
+}
+.title h1{
+    margin-top: -10px;
+    padding-bottom: -20px;
+    color: white;
+    margin-bottom: -22px;
+    text-align: left;
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+    
+}
+.title h3{
+    margin-top: 10px;
+    font-size: medium;
+     color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+}
+.title{
+    margin-right: 100px;
+}
+.content5{
+    height: 280px;
+    margin-top: -27px;
+    background-color: #0f1c29;
+}
+.project{
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+}
+.photo img{
+    object-fit: cover;     
+    object-position: center; 
+    height: 110px;
+    width: 175px;
+}
+.btn1{
+    margin-bottom: 10px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    background-color:  #22c55e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn1 img{
+    width: 20px;
+    height: 20px;
+    padding-left: 5px;
+    margin-right: 1px;
+}
+.content5 h3{
+    letter-spacing: 1px;
+    margin-top: -40px;
+    color: white;
+    text-align: center;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+}
+.content5 h1{
+    padding-top: 10px;
+    color: white;
+    text-align: center;
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+
+}
+.content6 h3{
+    letter-spacing: 1px;
+    margin-top: -40px;
+    color: black;
+    text-align: center;
+    font-size: 13px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+}
+.content6 h1{
+    padding-top: 10px;
+    color: #000000;
+    text-align: center;
+    font-family: 'SignPainter', sans-serif;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.pricing-card {
+    display: flex;
+    justify-content: center; 
+    gap: 20px;               
+    margin-top: 30px;
+}
+
+
+.card-item {
+    border-radius: 5px;
+    background-color: #0f1c29;
+    color: #ffffff;
+    width: 210px;           
+    text-align: center;
+    padding: 10px;           
+}
+
+.btn2 {
+    margin: 20px auto 10px auto; 
+    display: flex;
+    align-items: center;       
+    justify-content: center;
+    background-color:  #22c55e;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.card-body {
+    margin-top: -30px;
+    border-top: 2px solid  #22c55e;
+}
+.price {
+    font-family: 'Poppins', sans-serif;
+    font-size: 50px;
+    font-weight: 100;
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+}
+.currency {
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    margin-top: 3px;
+    margin-right: 0px;
+}
+.cents {
+    font-size: 20px;
+    margin-top: 10px;
+}
+.card-body h2 {
+    padding-bottom: 5px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    text-align: center;
+    font-weight: 100;
+    line-height: 20px;
+}
+.btn2 img {
+    width: 20px;
+    height: 20px;
+    padding-left: 5px;
+    margin-right: 1px;
+}
+.card-header h2 {
+    font-family: 'SignPainter', sans-serif;
+    font-weight: 100;
+    font-size: 40px;
+    padding-top: 1px;
+    margin-top: 5px;
+    text-align: center;
+    justify-content: center;
+}
+.content7{
+    
+    height: 300px;
+    width: 100%;
+    margin-top: 50px;
+    padding: 15px;
+    color: #ffffff;
+    display: flex;
+   background-color: #0f1c29;
+}
+.satu h2{
+    line-height: 15px;
+    max-width: 40%;
+    font-weight: 100;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+.satu h3{
+    color: #22c55e;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+    font-size: 13px;
+}
+.contact-icon img{
+    width: 15px;
+    height: 15px;
+    margin-right: 10px;
+}
+.contact-icon{
+    font-weight: 100;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 5px;
+    gap: 5px;
+    display: flex;
+}
+.worker{
+    margin-top: -75px;
+    width: 350px;
+    height: 390px;
+}
+.dua{
+     padding: 20px;
+    margin-left: -250px;
+    font-size: 12px;
+     font-family: 'Poppins', sans-serif;
+     font-weight: 100;
+}
+.dua h2{
+    line-height: 15px;
+    font-weight: 100;
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+}
+.satu{
+    margin-left: 50px;
+    padding: 25px;
+}
+.satu img{
+    width: 200px;
+    margin-right: 10px;
+}
+.footer{
+    padding-right: 1px;
+    padding: 5px;
+    font-size: 12px;
+    width: 100%;
+    background-color: #4c5157;
+    display: flex;
+}
+.copy{
+    margin-top: 1px;
+    color: white;
+    margin-left: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 100;
+}
+.social{
+    display: flex;
+    gap: 11px;
+    margin-left: 60%;
+}
+.social img{
+    width: 15px;
+    height: 15px;
+}
